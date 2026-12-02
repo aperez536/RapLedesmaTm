@@ -17,7 +17,7 @@
     },
     "dataSources": {
       "mainService": {
-        "uri": "/sap/opu/odata4/sap/zui_confviaje_o4/srvd/sap/zsd_confviaje/0001/?sap-language=ES",
+        "uri": "sap/opu/odata4/sap/zui_confviaje_o4/srvd/sap/zsd_confviaje/0001/?sap-language=ES",
         "type": "OData",
         "settings": {
           "annotations": [],
